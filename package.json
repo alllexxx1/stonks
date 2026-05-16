@@ -1,0 +1,17 @@
+{
+  "name": "stonks",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.3",
+  "scripts": {
+    "dev:web": "pnpm --filter @stonks/web dev",
+    "build:web": "pnpm --filter @stonks/web build",
+    "lint:web": "pnpm --filter @stonks/web lint",
+    "typecheck:web": "pnpm --filter @stonks/web typecheck",
+    "format:web": "pnpm --filter @stonks/web format"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@stonks/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "echo \"Generate frontend client from apps/api OpenAPI once the API is running.\""
+  }
+}
